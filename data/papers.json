@@ -1,0 +1,18 @@
+[
+    {
+      "id": "p1",
+      "title": "Deep Learning for Image Classification",
+      "abstract": "We propose a convolutional neural network architecture that improves image classification performance on CIFAR-10."
+    },
+    {
+      "id": "p2",
+      "title": "Efficient Database Indexing",
+      "abstract": "This paper explores B-tree variants to speed up large scale transactional database queries."
+    },
+    {
+      "id": "p3",
+      "title": "Reinforcement Learning for Robotics",
+      "abstract": "We study policy gradient methods applied to robotic manipulation tasks in continuous action spaces."
+    }
+  ]
+  

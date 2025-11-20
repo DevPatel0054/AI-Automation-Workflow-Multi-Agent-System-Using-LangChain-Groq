@@ -1,0 +1,7 @@
+langchain
+langchain-openai
+openai
+pytest
+python-dotenv
+langchain-groq
+groq
